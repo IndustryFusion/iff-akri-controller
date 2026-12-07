@@ -8,8 +8,8 @@ charset-normalizer==3.5.3
 click==8.5.1
 dnspython==2.9.2
 frozenlist==1.8.0
-google-auth==2.63.1
-idna==3.20
+google-auth==2.63.3
+idna==3.21
 iso8601==2.1.0
 kopf==1.45.2
 kubernetes==29.0.0
