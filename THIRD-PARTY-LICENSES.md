@@ -38,7 +38,7 @@ No third-party files are known in this repository.
 | [google-auth](https://pypi.org/project/google-auth/2.63.1/) | 2.63.1 | python | Apache 2.0 | [0ffddef9e4](#text-0ffddef9e4) |
 | [idna](https://pypi.org/project/idna/3.20/) | 3.20 | python | BSD-3-Clause | [88b8a16841](#text-88b8a16841) |
 | [iso8601](https://pypi.org/project/iso8601/2.1.0/) | 2.1.0 | python | MIT | [07c33d41a1](#text-07c33d41a1) |
-| [jsonpatch](https://pypi.org/project/jsonpatch/1.48/) | 1.48 | python | BSD-3-Clause | [16e24e139c](#text-16e24e139c) |
+| [jsonpatch](https://pypi.org/project/jsonpatch/1.49/) | 1.49 | python | BSD-3-Clause | [16e24e139c](#text-16e24e139c) |
 | [jsonpointer](https://pypi.org/project/jsonpointer/3.12/) | 3.12 | python | BSD-3-Clause | [5223468d81](#text-5223468d81) [5ff488cff7](#text-5ff488cff7) |
 | [kopf](https://pypi.org/project/kopf/1.45.2/) | 1.45.2 | python | MIT | [98071dfe40](#text-98071dfe40) |
 | [kubernetes](https://pypi.org/project/kubernetes/29.0.0/) | 29.0.0 | python | Apache License Version 2.0 | [9ba22acd66](#text-9ba22acd66) |
@@ -1556,7 +1556,7 @@ SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 
 ### Text 16e24e139c
 
-Of jsonpatch 1.48
+Of jsonpatch 1.49
 
 ~~~text
 Copyright (c) 2011 Stefan Kögl <stefan@skoegl.net>
