@@ -39,7 +39,7 @@ No third-party files are known in this repository.
 | [idna](https://pypi.org/project/idna/3.20/) | 3.20 | python | BSD-3-Clause | [88b8a16841](#text-88b8a16841) |
 | [iso8601](https://pypi.org/project/iso8601/2.1.0/) | 2.1.0 | python | MIT | [07c33d41a1](#text-07c33d41a1) |
 | [jsonpatch](https://pypi.org/project/jsonpatch/1.49/) | 1.49 | python | BSD-3-Clause | [16e24e139c](#text-16e24e139c) |
-| [jsonpointer](https://pypi.org/project/jsonpointer/3.12/) | 3.12 | python | BSD-3-Clause | [5223468d81](#text-5223468d81) [5ff488cff7](#text-5ff488cff7) |
+| [jsonpointer](https://pypi.org/project/jsonpointer/3.13/) | 3.13 | python | BSD-3-Clause | [5223468d81](#text-5223468d81) [5ff488cff7](#text-5ff488cff7) |
 | [kopf](https://pypi.org/project/kopf/1.45.2/) | 1.45.2 | python | MIT | [98071dfe40](#text-98071dfe40) |
 | [kubernetes](https://pypi.org/project/kubernetes/29.0.0/) | 29.0.0 | python | Apache License Version 2.0 | [9ba22acd66](#text-9ba22acd66) |
 | [multidict](https://pypi.org/project/multidict/6.9.1/) | 6.9.1 | python | Apache License 2.0 | [cf416e3b08](#text-cf416e3b08) |
@@ -1574,7 +1574,7 @@ THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS "AS IS" AND 
 
 ### Text 5223468d81
 
-Of jsonpointer 3.12
+Of jsonpointer 3.13
 
 ~~~text
 Stefan Kögl <stefan@skoegl.net>
@@ -1584,7 +1584,7 @@ Christopher J. White <chris@grierwhite.com>
 
 ### Text 5ff488cff7
 
-Of jsonpointer 3.12
+Of jsonpointer 3.13
 
 ~~~text
 Copyright (c) 2011 Stefan Kögl <stefan@skoegl.net>
