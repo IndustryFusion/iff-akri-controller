@@ -47,7 +47,7 @@ No third-party files are known in this repository.
 | [propcache](https://pypi.org/project/propcache/0.5.4/) | 0.5.4 | python | Apache-2.0 | [0ffddef9e4](#text-0ffddef9e4) [1eb16be0db](#text-1eb16be0db) |
 | [pyasn1](https://pypi.org/project/pyasn1/0.6.5/) | 0.6.5 | python | BSD-2-Clause | [b84b12d5d3](#text-b84b12d5d3) |
 | [pyasn1-modules](https://pypi.org/project/pyasn1-modules/0.4.2/) | 0.4.2 | python | BSD | [b84b12d5d3](#text-b84b12d5d3) |
-| [pycparser](https://pypi.org/project/pycparser/3.12/) | 3.12 | python | BSD-3-Clause | [71d4cb0f0e](#text-71d4cb0f0e) |
+| [pycparser](https://pypi.org/project/pycparser/3.13/) | 3.13 | python | BSD-3-Clause | [71d4cb0f0e](#text-71d4cb0f0e) |
 | [pymongo](https://pypi.org/project/pymongo/4.20.2/) | 4.20.2 | python | Apache-2.0 | [0ffddef9e4](#text-0ffddef9e4) |
 | [python-dateutil](https://pypi.org/project/python-dateutil/2.9.0.post0/) | 2.9.0.post0 | python | Dual License | [780b923b29](#text-780b923b29) |
 | [python-json-logger](https://pypi.org/project/python-json-logger/2.0.7/) | 2.0.7 | python | BSD | [8c92904ca9](#text-8c92904ca9) |
@@ -1938,7 +1938,7 @@ POSSIBILITY OF SUCH DAMAGE.
 
 ### Text 71d4cb0f0e
 
-Of pycparser 3.12
+Of pycparser 3.13
 
 ~~~text
 pycparser -- A C parser in Python
